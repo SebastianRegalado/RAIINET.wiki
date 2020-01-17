@@ -6,12 +6,12 @@ of computer hackers. Each player controls eight pieces, called links. There are 
 of links: viruses and data. Each player has two goals:
 1. Download four data
 2. Make the opponent download four viruses
-Upon achieving either goal, the player wins the game.
-A game of RAIInet consists of an 8 * 8 board on which players secretly place links face down.
-In this way, only the player who placed the link knows whether it is data or a virus.
+
+Upon achieving either goal, the player wins the game. A game of RAIInet consists of an 8 * 8 board on which players secretly place links face down. In this way, only the player who placed the link knows whether it is data or a virus.
 The layout of a turn is as follows:
 1. Optionally, use a single ability.
 2. Move one of your links in any cardinal direction.
+
 After a legal movement, the turn passes to your opponent, and the game continues.
 There are two ways to achieve your goals. Moving a link o the opponent's edge of the board
 causes you to immediately download the moved link. There are two ways to force your opponent
