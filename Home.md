@@ -2,7 +2,7 @@
 
 In this project, your group will work together to produce the video game RAIInet, a game similar
 in style to Stratego. RAIInet is a game played between two opposing players, who take on the role
-of computer hackers. Each player controls eight pieces, called links. There are two dierent kinds
+of computer hackers. Each player controls eight pieces, called links. There are two different kinds
 of links: viruses and data. Each player has two goals:
 1. Download four data
 2. Make the opponent download four viruses
@@ -13,7 +13,7 @@ The layout of a turn is as follows:
 2. Move one of your links in any cardinal direction.
 
 After a legal movement, the turn passes to your opponent, and the game continues.
-There are two ways to achieve your goals. Moving a link o the opponent's edge of the board
+There are two ways to achieve your goals. Moving a link off the opponent's edge of the board
 causes you to immediately download the moved link. There are two ways to force your opponent
 to download your links: either by moving them onto the opponent's server ports or by losing to
 their link in a battle. By keeping which links are viruses and which links are data hidden, you can
