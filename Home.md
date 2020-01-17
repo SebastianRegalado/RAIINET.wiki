@@ -20,6 +20,7 @@ their link in a battle. By keeping which links are viruses and which links are d
 keep your opponent guessing as to what your game plan is!
 
 **Links**
+
 There are two kinds of links: data, and viruses. If at any point a player has downloaded four
 data, they win the game. Conversely, if they have downloaded four viruses, they lose the game. In
 addition to being viruses or data, links have a strength between 1 and 4, with 1 being the weakest
@@ -27,6 +28,7 @@ and 4 being the strongest. Initially, players are given viruses and data of each
 for a total of 8 links.
 
 **Movement and Capturing**
+
 Each turn you must move a single link you control one space in a cardinal direction. This movement
 is subject to a few conditions:
 1. You cannot move a link on top of another link you control (but can on top of an opponent's
@@ -45,6 +47,7 @@ After moving one link, your turn ends. This is the only way a turn can be ended;
 "pass" option.
 
 **Abilities**
+
 In addition to the basic movements, each player has a set of ve ability cards available to them at
 the start of the game. Each card can only be used once per game; however, players select which
 cards they wish to use, and can take up to 2 of each kind. For example, player 1 may decide to
@@ -70,12 +73,14 @@ After doing so, its effects resolve and you cannot play any other abilities on t
 the turn will end.
 
 **Winning and Losing**
+
 When you have downloaded four data, regardless of their strength or who they belonged to originally, you win the game. Conversely, if you ever have downloaded four viruses, you immediately
 lose the game.
 Your program need not have a game over screen, but it must be clear that the program stopped
 because a player won the game, and it must indicate which player won.
 
 **Command Interpreter**
+
 You interact with the system by issuing text-based commands. The following commands are supported:
 1. move <A> <dir> moves the link A (where this can be any link you control) in the direction
 dir, which can be any of up, down, left, right.
@@ -94,7 +99,8 @@ the construction of test cases.
 
 End-of-le (EOF) terminates the game.
 
-Command-line Interface
+**Command-line Interface**
+
 Your program should support the following options on the command line:
 1. -ability1 <order> specifies the abilities for player 1 (this is a list of the 5 abilities player
 1 will use). If not specified, use the default set of abilities (Link boost, Firewall, Download,
